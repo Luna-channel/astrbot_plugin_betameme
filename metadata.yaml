@@ -1,0 +1,7 @@
+name: astrbot_plugin_betameme
+display_name: 贝塔表情包插件
+desc: BetaMeme 表情包插件，支持配置驱动情绪、人格表情包和 LLM 占位符发送。
+help: 使用 /betameme help 查看指令。
+version: v0.1.0
+author: 柯尔
+repo: 
