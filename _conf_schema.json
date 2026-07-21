@@ -8,6 +8,7 @@
                 "name": "情绪映射",
                 "hint": "新增一个可用于 {memes:情绪标识名} 的情绪。",
                 "display_item": "name",
+                "hide_hint_in_list": true,
                 "items": {
                     "name": {
                         "description": "情绪标识名",
